@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERA — 12 Chapters of the Night Market</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="sky"></div>
+  <div id="lanterns" aria-hidden="true"></div>
+  <div id="stalls" aria-hidden="true"></div>
+
+  <header id="topbar">
+    <div id="logo">🏮 LANTERA</div>
+    <div id="chapters" title="Chapters: clear one, the next opens"></div>
+    <div id="scorebox">SCORE <b id="score">0</b></div>
+  </header>
+
+  <section id="foe-zone">
+    <div id="foe-hand" aria-label="Opponent hand"></div>
+    <div id="foe-panel"></div>
+  </section>
+
+  <section id="table-zone">
+    <div id="combo-banner"></div>
+    <div id="played-row"></div>
+    <div id="floaters"></div>
+  </section>
+
+  <section id="player-zone">
+    <div id="player-panel"></div>
+    <div id="hand" aria-label="Your hand"></div>
+    <div id="controls">
+      <div id="piles"></div>
+      <button id="end-turn" type="button">END TURN ⏎</button>
+      <div id="hint">Click a card or press 1–8 · E end turn · M mute</div>
+    </div>
+  </section>
+
+  <aside id="log"></aside>
+  <div id="overlay"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
